@@ -1,4 +1,5 @@
 import { Tabs } from "expo-router";
+import { Text } from "react-native";
 import { colors } from "../../src/theme";
 
 const tabs = [
@@ -33,7 +34,7 @@ export default function TabLayout() {
           options={{
             title: tab.title,
             tabBarIcon: ({ color }) => (
-              <span style={{ color }}>{tab.symbol}</span> as never
+              <Text style={{ color, fontSize: 21, lineHeight: 24 }}>{tab.symbol}</Text>
             ),
           }}
         />
