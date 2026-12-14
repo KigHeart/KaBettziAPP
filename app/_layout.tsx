@@ -11,6 +11,8 @@ export default function RootLayout() {
         <StatusBar style="dark" />
         <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.canvas } }}>
           <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="assessment" />
+          <Stack.Screen name="offer-preview" />
         </Stack>
       </DemoProvider>
     </SafeAreaProvider>
