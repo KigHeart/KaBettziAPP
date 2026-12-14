@@ -2,7 +2,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { Screen, SectionHeading } from "../../src/components/Screen";
 import { colors, radius, spacing } from "../../src/theme";
 
-function Action({ label, symbol, onPress }: { label: string; symbol: string; onPress?: () => void }) {
+function Action({ label, symbol }: { label: string; symbol: string }) {
   return (
     <View style={styles.action}>
       <View style={styles.actionIcon}><Text style={styles.actionSymbol}>{symbol}</Text></View>
@@ -19,7 +19,7 @@ export default function HomeScreen() {
           <Text style={styles.eyebrow}>KABETZI</Text>
           <Text style={styles.greeting}>Good afternoon</Text>
         </View>
-        <Pressable style={styles.avatar}><Text style={styles.avatarText}>K</Text></Pressable>
+        <View style={styles.avatar}><Text style={styles.avatarText}>K</Text></View>
       </View>
 
       <View style={styles.balanceCard}>
