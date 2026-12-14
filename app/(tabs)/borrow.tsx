@@ -1,4 +1,4 @@
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { Screen } from "../../src/components/Screen";
 import { colors, radius, spacing } from "../../src/theme";
 
@@ -18,9 +18,6 @@ export default function BorrowScreen() {
         <Text style={styles.point}>02  Read every fee and term.</Text>
         <Text style={styles.point}>03  Never borrow to fund gambling.</Text>
       </View>
-      <Pressable style={styles.button} accessibilityRole="button">
-        <Text style={styles.buttonText}>Borrowing guide</Text>
-      </Pressable>
       <Text style={styles.footnote}>Prototype only. No loan applications or disbursements are processed.</Text>
     </Screen>
   );
