@@ -1,13 +1,13 @@
-import { StyleSheet, Text, View, Pressable } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { Screen, SectionHeading } from "../../src/components/Screen";
 import { colors, radius, spacing } from "../../src/theme";
 
 function Action({ label, symbol, onPress }: { label: string; symbol: string; onPress?: () => void }) {
   return (
-    <Pressable onPress={onPress} style={({ pressed }) => [styles.action, pressed && { opacity: 0.75 }]}>
+    <View style={styles.action}>
       <View style={styles.actionIcon}><Text style={styles.actionSymbol}>{symbol}</Text></View>
       <Text style={styles.actionLabel}>{label}</Text>
-    </Pressable>
+    </View>
   );
 }
 
