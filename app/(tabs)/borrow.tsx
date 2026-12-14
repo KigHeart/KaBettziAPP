@@ -14,7 +14,7 @@ export default function BorrowScreen() {
   function readAmount() {
     const normalized = amountText.replace(/,/g, "").trim();
     const amount = Number(normalized);
-    if (!normalized || !Number.isFinite(amount) || amount <= 0 || !/^\\d+(\\.\\d{1,2})?$/.test(normalized)) {
+    if (!normalized || !Number.isFinite(amount) || amount <= 0 || !/^\d+(\.\d{1,2})?$/.test(normalized)) {
       setError("Enter a valid amount greater than zero, using up to two decimal places.");
       return null;
     }
