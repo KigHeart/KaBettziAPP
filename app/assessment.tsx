@@ -6,7 +6,7 @@ import { colors, radius, spacing } from "../src/theme";
 
 function parseMoney(value: string) {
   const normalized = value.replace(/,/g, "").trim();
-  if (!normalized || !/^\\d+(\\.\\d{1,2})?$/.test(normalized)) return null;
+  if (!normalized || !/^\d+(\.\d{1,2})?$/.test(normalized)) return null;
   const amount = Number(normalized);
   return Number.isFinite(amount) && amount >= 0 ? amount : null;
 }
