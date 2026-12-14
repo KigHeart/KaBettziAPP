@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "KaBetzi",
+    "slug": "kabetzi",
+    "scheme": "kabetzi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ke.kabetzi.app"
+    },
+    "android": {
+      "package": "ke.kabetzi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F2EA"
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
