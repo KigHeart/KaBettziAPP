@@ -16,9 +16,9 @@ export default function OfferPreviewScreen() {
   const [dueDate, setDueDate] = useState("");
   const [error, setError] = useState("");
   const fee = Number(feeText);
-  const valid = Number.isFinite(principal) && principal > 0 && /^\\d+(\\.\\d{1,2})?$/.test(feeText.trim()) && Number.isFinite(fee) && fee >= 0;
+  const valid = Number.isFinite(principal) && principal > 0 && /^\d+(\.\d{1,2})?$/.test(feeText.trim()) && Number.isFinite(fee) && fee >= 0;
   const total = principal + (valid ? fee : 0);
-  const dateValid = /^\\d{4}-\\d{2}-\\d{2}$/.test(dueDate) && !Number.isNaN(Date.parse(dueDate)) && new Date(dueDate).toISOString().slice(0, 10) === dueDate;
+  const dateValid = /^\d{4}-\d{2}-\d{2}$/.test(dueDate) && !Number.isNaN(Date.parse(dueDate)) && new Date(dueDate).toISOString().slice(0, 10) === dueDate;
 
   function reviewDisclosure() {
     if (!valid || !dateValid) {
