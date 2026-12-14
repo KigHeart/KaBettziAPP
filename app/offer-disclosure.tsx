@@ -12,7 +12,7 @@ export default function OfferDisclosureScreen() {
   const principal = Number(params.principal);
   const fee = Number(params.fee);
   const total = principal + fee;
-  const valid = Number.isFinite(principal) && principal > 0 && Number.isFinite(fee) && fee >= 0 && /^\\d{4}-\\d{2}-\\d{2}$/.test(params.dueDate ?? "");
+  const valid = Number.isFinite(principal) && principal > 0 && Number.isFinite(fee) && fee >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(params.dueDate ?? "");
 
   return (
     <Screen>
