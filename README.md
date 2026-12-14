@@ -37,7 +37,19 @@ KaBetzi's proposed betting-related use case requires specialist Kenyan legal rev
 
 ## Repository status
 
-This repository is being initialized. See [Mobile architecture](docs/architecture.md) and [Development roadmap](docs/roadmap.md).
+The first Expo mobile shell is now in place on the `feat/mobile-app-foundation` branch. It includes the KaBetzi design tokens, four primary tabs, a borrower home dashboard, and placeholder Activity, Borrow, and Account screens. See [Mobile architecture](docs/architecture.md) and [Development roadmap](docs/roadmap.md).
+
+## Run the mobile app
+
+Requirements: Node.js 22.13 or later and npm.
+
+```bash
+npm install
+npx expo install --fix
+npm run start
+```
+
+Use the Expo development client or Expo Go compatible with SDK 58 to open the project on Android or iOS. For a local type check, run `npm run typecheck`.
 
 ## Important
 
